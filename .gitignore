@@ -1,0 +1,13 @@
+# Python
+__pycache__/
+.ipynb_checkpoints/
+
+# Models
+models/
+
+# DVC cache
+.dvc/cache
+
+# Data (tracked by DVC)
+data/raw/
+data/processed/
