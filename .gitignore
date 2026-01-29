@@ -1,13 +1,18 @@
 # Python
 __pycache__/
+*.pyc
 .ipynb_checkpoints/
 
-# Models
+# Virtual environment
+venv/
+.env/
+
+# Models (generated artifacts)
 models/
 
-# DVC cache
-.dvc/cache
+# DVC
+.dvc/cache/
+.dvc/tmp/
 
-# Data (tracked by DVC)
-data/raw/
-data/processed/
+# Data (tracked by DVC, not Git)
+data/
