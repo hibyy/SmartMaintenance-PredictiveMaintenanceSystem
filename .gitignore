@@ -1,18 +1,40 @@
+# =====================
 # Python
+# =====================
 __pycache__/
 *.pyc
-.ipynb_checkpoints/
+*.pyo
+*.pyd
+.env
 
-# Virtual environment
-venv/
-.env/
+# =====================
+# Data (handled by DVC)
+# =====================
+data/*.csv
+data/processed/
+!data.dvc
 
-# Models (generated artifacts)
-models/
+# =====================
+# Models
+# =====================
+models/*.pkl
+models/*.joblib
 
+# =====================
+# W&B
+# =====================
+wandb/
+wandb-debug.log
+wandb-settings.json
+
+# =====================
 # DVC
+# =====================
 .dvc/cache/
 .dvc/tmp/
 
-# Data (tracked by DVC, not Git)
-data/
+# =====================
+# OS
+# =====================
+.DS_Store
+Thumbs.db
